@@ -1,8 +1,8 @@
 ```
 on main via gh
 > hi, i'm eujun
-stage         21 / warwick CS graduate
-role          building cool stuff, keeping some repos private for now!
+stage         21 / corgi
+role          member of technical staff
 langs         cpp / python / typescript
 interests     security / HPC / startups
 ```
